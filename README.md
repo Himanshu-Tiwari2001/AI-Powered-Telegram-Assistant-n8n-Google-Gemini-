@@ -34,5 +34,13 @@ Improved response time and user experience using contextual memory.
 # **Telegram Bot**
 <img width="1351" height="1116" alt="image" src="https://github.com/user-attachments/assets/afba52c3-fba8-4f3a-bfdb-e782301da750" />
 
+## **Primary Workflow**
+<img width="1541" height="696" alt="image" src="https://github.com/user-attachments/assets/606bfc59-c4b6-4d8d-9804-8b736292710c" />
+
+
+# **calling Different Workflow via Primary Workflow**
+<img width="1565" height="726" alt="image" src="https://github.com/user-attachments/assets/451ac8c5-f1f4-4468-aebe-925743dc82c1" />
+
+
 
 
